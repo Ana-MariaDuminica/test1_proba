@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PracticalProbaTest</string>
+    <string name="title_activity_practical_proba_secondary">PracticalProbaSecondary</string>
+    <string name="press_me">Press me!</string>
+    <string name="press_me_too">Press me, too!</string>
+    <string name="_0">0</string>
+</resources>

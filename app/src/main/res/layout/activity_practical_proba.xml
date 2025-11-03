@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+
+    <Button
+        android:id="@+id/left_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/input1"
+        android:text="@string/press_me" />
+
+    <Button
+        android:id="@+id/right_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@id/input2"
+        android:text="@string/press_me_too" />
+
+    <EditText
+        android:id="@+id/input1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="7"
+        android:enabled="false"
+        android:saveEnabled="false"
+        android:inputType="text"
+        android:layout_alignParentLeft="true"
+        android:gravity="center"
+        android:layout_below="@+id/second_activity"
+        android:text="0" />
+
+    <EditText
+        android:id="@+id/input2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="7"
+        android:enabled="false"
+        android:saveEnabled="false"
+        android:inputType="text"
+        android:layout_alignParentRight="true"
+        android:gravity="center"
+        android:layout_below="@+id/second_activity"
+        android:text="0" />
+
+    <Button
+        android:id="@+id/second_activity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:text="NAVIGATE TO SECONDARY ACTIVITY" />
+</RelativeLayout>
